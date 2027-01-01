@@ -16,7 +16,10 @@ it, with the arena all around you. No headset? It plays on your monitor too, in 
 
 ## Install
 
-Download `Twisted-Metal-VR-1.0-PCVR.zip` from the [latest release](https://github.com/GameOrDie007/Twisted-Metal-VR/releases/latest), unzip it, and double-click `Setup.bat`.
+**The easy way:** download **[Twisted Metal VR Installer.exe](https://github.com/GameOrDie007/Game-Or-Die-Installer/releases/latest/download/Twisted.Metal.VR.Installer.exe)**,
+and double-click it. Press **UNWRAP IT** if it is still wrapped, then **INSTALL**.
+
+Or by hand: download `Twisted-Metal-VR-1.0-PCVR.zip` from the [latest release](https://github.com/GameOrDie007/Twisted-Metal-VR/releases/latest), unzip it, and double-click `Setup.bat`.
 Setup installs the game for you (no administrator) and looks for your disc in the CD drive and the usual places: your
 Desktop, Documents and Downloads (OneDrive too), your Games folder and the top of each drive. If it does not find it, drag
 the disc image onto the window. It makes a desktop shortcut and, if you want, a Steam library entry.
